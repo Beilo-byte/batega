@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "Batega · Estudi i pissarra musical",
+  "short_name": "Batega",
+  "lang": "ca",
+  "description": "Crea ritmes i melodies amb la veu i escriu música a la pissarra.",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "theme_color": "#292c4b",
+  "background_color": "#fcfaf5",
+  "categories": [
+    "music",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icona-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Estudi",
+      "url": "./#estudi"
+    },
+    {
+      "name": "Pissarra",
+      "url": "./#pissarra"
+    }
+  ]
+}
